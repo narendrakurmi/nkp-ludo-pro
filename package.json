@@ -1,8 +1,0 @@
-{
-  "name": "nkp-ludo-server",
-  "version": "1.3.0",
-  "description": "NKP Ludo online server (2D + 3D), no dependencies",
-  "main": "server.js",
-  "scripts": { "start": "node server.js" },
-  "engines": { "node": ">=18" }
-}
